@@ -44,6 +44,12 @@
 
     - [Function Description](09.History#function-description)
 
+- [Favorites](10.Favorite#english)
+
+    - [Open the Favorites window](10.Favorite#open-the-favorites-window)
+
+    - [Functionality](10.Favorite#functionality)
+
 
 
 # 简体中文
@@ -85,3 +91,9 @@
     - [打开记录记录窗口](09.History#打开记录记录窗口)
 
     - [功能说明](09.History#功能说明)
+
+- [收藏夹](10.Favorite#简体中文)
+
+    - [打开收藏窗口](10.Favorite#打开收藏窗口)
+
+    - [功能说明](10.Favorite#功能说明)
