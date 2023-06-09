@@ -6,30 +6,54 @@
 
 # English
 
-- Installation
+- [Installation](01.Installation#english)
 
     - [Installation Methods](01.Installation#installation-methods)
 
     - [Notes](01.Installation#notes)
 
-- Installation Packages (When the Python package is not installed automatically)
+- [Installation Packages (When the Python package is not installed automatically)](02.InstallationPackages.md#english)
 
     - [Automatic Installation](02.InstallationPackages#automatic-installation)
 
     - [Manual Installation](02.InstallationPackages#manual-installation)
 
+- [Language Selection](03.LanguageSelection#english)
+
+- [Translation API Configuration](04.TranslationApiConfiguration.md#english)
+
+    - [Open the Translation API Configuration Window](04.TranslationApiConfiguration#open-the-translation-api-configuration-window)
+
+    - [Translation API Description](04.TranslationApiConfiguration#translation-api-description)
+
+    - [API Test](04.TranslationApiConfiguration#api-test)
+
+    - [TagComplete Translation enhancement](04.TranslationApiConfiguration#tagcomplete-translation-enhancement)
+
 
 
 # 简体中文
 
-- 安装
+- [安装](01.Installation#简体中文)
 
     - [安装方式](01.Installation#安装方式)
 
     - [注意事项](01.Installation#注意事项)
 
-- 安装Python包（当 Python 包未能自动安装时）
+- [安装Python包（当 Python 包未能自动安装时）](02.InstallationPackages.md#简体中文)
 
     - [自动安装](02.InstallationPackages#自动安装)
 
     - [手动安装](02.InstallationPackages#手动安装)
+
+- [语言选择](03.LanguageSelection#简体中文)
+
+- [翻译API配置](04.TranslationApiConfiguration.md#简体中文)
+
+    - [打开翻译API配置窗口](04.TranslationApiConfiguration#打开翻译api配置窗口)
+
+    - [翻译API说明](04.TranslationApiConfiguration#翻译api说明)
+
+    - [API测试](04.TranslationApiConfiguration#api测试)
+
+    - [TagComplete 翻译增强](04.TranslationApiConfiguration#tagcomplate-翻译增强)
