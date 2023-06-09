@@ -52,8 +52,8 @@
 
     - [打开翻译API配置窗口](04.TranslationApiConfiguration#打开翻译api配置窗口)
 
-    - [翻译API说明](04.TranslationApiConfiguration#翻译api说明)
+    - [翻译接口说明](04.TranslationApiConfiguration#翻译接口说明)
 
-    - [API测试](04.TranslationApiConfiguration#api测试)
+    - [接口测试](04.TranslationApiConfiguration#接口测试)
 
     - [TagComplete 翻译增强](04.TranslationApiConfiguration#tagcomplate-翻译增强)
