@@ -30,6 +30,7 @@
 
     - [TagComplete Translation enhancement](04.TranslationApiConfiguration#tagcomplete-translation-enhancement)
 
+- [Format of prompts](05.FormatOfPrompts.md#english)
 
 
 # 简体中文
@@ -57,3 +58,5 @@
     - [接口测试](04.TranslationApiConfiguration#接口测试)
 
     - [TagComplete 翻译增强](04.TranslationApiConfiguration#tagcomplate-翻译增强)
+
+- [Prompt格式](05.FormatOfPrompts.md#简体中文)
