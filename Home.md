@@ -269,7 +269,7 @@
 
         - [开发方式](32.Contributing#开发方式)
 
-        - [自定义主题](32.Contributing#开发方式)
+        - [自定义主题](32.Contributing#自定义主题)
 
 - [常见问题](40.FAQ#简体中文)
 
