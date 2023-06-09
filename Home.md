@@ -8,9 +8,9 @@
 
 - Install
 
-    - [Installation Methods](./01.Install.md#installation-methods)
+    - [Installation Methods](01.Install#installation-methods)
 
-    - [Notes](./01.Install.md#notes)
+    - [Notes](01.Install#notes)
 
 
 
@@ -18,6 +18,6 @@
 
 - 安装
 
-    - [安装方法](./01.Install.md#安装方式)
+    - [安装方法](01.Install#安装方式)
 
-    - [注意事项](./01.Install.md#注意事项)
+    - [注意事项](01.Install#注意事项)
