@@ -77,13 +77,77 @@
 
     - [Other Features](14.OtherFeatures#english)
 
-        - [Show/Collapse the expanded panel](14.OtherFeatures#showcollapse-the-expanded-panel)
+        - [Show/Collapse the extension panel](14.OtherFeatures#showcollapse-the-extension-panel)
 
         - [Show/Hide the WebUI input box](14.OtherFeatures#showhide-the-webui-input-box)
 
         - [Copy all keywords to the clipboard](14.OtherFeatures#copy-all-keywords-to-the-clipboard)
 
         - [Delete all keywords](14.OtherFeatures#delete-all-keywords)
+
+- List of keywords
+
+    - [List of keywords](20.ListOfKeywords#english)
+
+        - [Keyword Operations](20.ListOfKeywords#keyword-operations)
+
+        - [Drag and Drop Sorting](20.ListOfKeywords#drag-and-drop-sorting)
+
+        - [Weight Adjustment](20.ListOfKeywords#weight-adjustment)
+
+        - [Insert Line Break](20.ListOfKeywords#insert-line-break)
+
+        - [Translate to English](20.ListOfKeywords#translate-to-english)
+
+        - [Copy Keyword](20.ListOfKeywords#copy-keyword)
+
+        - [Favorite/Unfavorite Keyword](20.ListOfKeywords#favoriteunfavorite-keyword)
+
+        - [Disable Keyword](20.ListOfKeywords#disable-keyword)
+
+        - [Translate to Local Language](20.ListOfKeywords#translate-to-local-language)
+
+        - [Highlight Keyword](20.ListOfKeywords#highlight-keyword)
+
+        - [Highlight Keywords in WebUI Input Box](20.ListOfKeywords#highlight-keywords-in-webui-input-box)
+
+    - [Batch Operation](21.BatchOperation#english)
+
+- Other
+
+    - [Writing in WebUI input box](30.WritingInWebUIInputBox#english)
+
+    - [Extension update description (important)](31.ExtensionUpdateDescription#english)
+
+    - [Contributing](32.Contributing#contributing)
+
+        - [Development](32.Contributing#development)
+
+        - [Custom Theme](32.Contributing#custom-theme)
+
+- [FAQ](40.FAQ#english)
+
+    - [Q: What is the difference between translation interfaces that do not require API keys and those that require API keys?](40.FAQ#q-what-is-the-difference-between-translation-interfaces-that-do-not-require-api-keys-and-those-that-require-api-keys)
+
+    - [Q: Unable to use translation service, clicking "Test!" results in "No module named 'xxx'" error message?](40.FAQ#q-unable-to-use-translation-service-clicking-test-results-in-no-module-named-xxx-error-message)
+
+    - [Q: Display error message: "Connection to backend API service failed. Please manually refresh the webpage. If it still doesn't work, please restart the WebUI."](40.FAQ#q-display-error-message-connection-to-backend-api-service-failed-please-manually-refresh-the-webpage-if-it-still-doesnt-work-please-restart-the-webui)
+
+    - [Q: Why did the extension install successfully and there were no error outputs in the console, but there is still no extension panel on the webpage?](40.FAQ#q-why-did-the-extension-install-successfully-and-there-were-no-error-outputs-in-the-console-but-there-is-still-no-extension-panel-on-the-webpage)
+
+    - [Q: Don't need translation services, just want to use it in an offline environment?](40.FAQ#q-dont-need-translation-services-just-want-to-use-it-in-an-offline-environment)
+
+    - [Q: Why isn't the Prompt automatically translated into the local language when pasted in the WebUI, or only partially translated?](40.FAQ#q-why-isnt-the-prompt-automatically-translated-into-the-local-language-when-pasted-in-the-webui-or-only-partially-translated)
+
+    - [Q: Why are some translation results "0"?](40.FAQ#q-why-are-some-translation-results-0)
+
+    - [Q: Why are there two identical buttons under the generate button?](40.FAQ#q-why-were-there-two-translation-buttons-before-and-now-there-is-only-one)
+
+    - [Q: Why do some Lora and LyCORIS keep flashing repeatedly?](40.FAQ#q-why-do-some-lora-and-lycoris-keep-flashing-repeatedly)
+
+    - [Q: Why were there two translation buttons before and now there is only one?](40.FAQ#q-why-are-there-two-identical-buttons-under-the-generate-button)
+
+    - [Q: Why does this extension not have a version number and update description?](40.FAQ#q-why-does-this-extension-not-have-a-version-number-and-update-description)
 
 
 # 简体中文
@@ -166,3 +230,67 @@
         - [复制所有关键词到粘贴板](14.OtherFeatures#复制所有关键词到粘贴板)
 
         - [删除所有关键词](14.OtherFeatures#删除所有关键词)
+
+- 关键词列表
+
+    - [关键词列表](20.ListOfKeywords#简体中文)
+
+        - [关键词操作](20.ListOfKeywords#关键词操作)
+
+        - [拖动排序](20.ListOfKeywords#拖动排序)
+
+        - [权重调整](20.ListOfKeywords#权重调整)
+
+        - [插入换行符](20.ListOfKeywords#插入换行符)
+
+        - [翻译到英文](20.ListOfKeywords#翻译到英文)
+
+        - [复制关键词](20.ListOfKeywords#复制关键词)
+
+        - [收藏/取消收藏](20.ListOfKeywords#收藏取消收藏关键词)
+
+        - [禁用关键词](20.ListOfKeywords#禁用关键词)
+
+        - [翻译到本地语言](20.ListOfKeywords#翻译到本地语言)
+
+        - [高亮关键词](20.ListOfKeywords#高亮关键词)
+
+        - [在WebUI输入框中高亮关键词](20.ListOfKeywords#在webui输入框中高亮关键词)
+
+    - [批量操作](21.BatchOperation#简体中文)
+
+- 其它
+
+    - [在WebUI的输入框中编写](30.WritingInWebUIInputBox#简体中文)
+
+    - [扩展更新说明（重要）](31.ExtensionUpdateDescription#简体中文)
+
+    - [帮助开发](32.Contributing#帮助开发)
+
+        - [开发方式](32.Contributing#开发方式)
+
+        - [自定义主题](32.Contributing#开发方式)
+
+- [常见问题](40.FAQ#简体中文)
+
+    - [Q: 无需api key的翻译接口和需要api key的翻译接口有什么区别？](40.FAQ#q-无需api-key的翻译接口和需要api-key的翻译接口有什么区别)
+
+    - [Q: 无法使用翻译服务，点击“测试”，提示“No module named 'xxx'”？](40.FAQ#q-无法使用翻译服务点击测试提示no-module-named-xxx)
+
+    - [Q: 显示错误消息："连接到后台接口服务失败，请手动再刷新一次网页。如果还是不行，请重启WebUI"。](40.FAQ#q-显示错误消息连接到后台接口服务失败请手动再刷新一次网页如果还是不行请重启webui)
+
+    - [Q: 为什么扩展安装成功了，控制台也没有错误输出，但网页中就是没有扩展的面板？](40.FAQ#q-为什么扩展安装成功了控制台也没有错误输出但网页中就是没有扩展的面板)
+
+    - [Q: 不需要翻译服务，只想在离线环境中使用？](40.FAQ#q-不需要翻译服务只想在离线环境中使用)
+
+    - [Q: 为什么在WebUI里粘贴了Prompt，但是没有自动翻译到本地语言，或者只翻译了一部分？](40.FAQ#q-为什么在webui里粘贴了prompt但是没有自动翻译到本地语言或者只翻译了一部分)
+
+    - [Q: 为什么翻译结果有些是“0”？](40.FAQ#q-为什么翻译结果有些是0)
+
+    - [Q: 为什么生成按钮下面有两个描述一样的按钮？](40.FAQ#q-为什么生成按钮下面有两个描述一样的按钮)
+
+    - [Q: 为什么有些Lora和LyCORIS会不停的闪烁？](40.FAQ#q-为什么有些lora和lycoris会不停的闪烁)
+
+    - [Q: 为什么之前有两个翻译按钮，现在还有一个了？](40.FAQ#q-为什么之前有两个翻译按钮现在还有一个了)
+
+    - [Q: 为什么此扩展没有版本号和更新描述？](40.FAQ#q-为什么此扩展没有版本号和更新描述)
