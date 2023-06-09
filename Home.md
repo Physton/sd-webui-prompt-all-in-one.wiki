@@ -32,6 +32,10 @@
 
 - [Format of prompts](05.FormatOfPrompts#english)
 
+- [Theme Style](06.ThemeStyle#english)
+
+- [Automatic Translation](07.AutomaticTranslation#english)
+
 
 # 简体中文
 
@@ -60,3 +64,7 @@
     - [TagComplete 翻译增强](04.TranslationApiConfiguration#tagcomplate-翻译增强)
 
 - [Prompt格式](05.FormatOfPrompts#简体中文)
+
+- [主题风格](06.ThemeStyle#简体中文)
+
+- [自动翻译](07.AutomaticTranslation#简体中文)
