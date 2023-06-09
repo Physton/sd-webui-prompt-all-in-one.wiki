@@ -12,7 +12,7 @@
 
     - [Notes](01.Installation#notes)
 
-- [Installation Packages (When the Python package is not installed automatically)](02.InstallationPackages.md#english)
+- [Installation Packages (When the Python package is not installed automatically)](02.InstallationPackages#english)
 
     - [Automatic Installation](02.InstallationPackages#automatic-installation)
 
@@ -20,7 +20,7 @@
 
 - [Language Selection](03.LanguageSelection#english)
 
-- [Translation API Configuration](04.TranslationApiConfiguration.md#english)
+- [Translation API Configuration](04.TranslationApiConfiguration#english)
 
     - [Open the Translation API Configuration Window](04.TranslationApiConfiguration#open-the-translation-api-configuration-window)
 
@@ -36,6 +36,15 @@
 
 - [Automatic Translation](07.AutomaticTranslation#english)
 
+- [Tooltip](08.Tooltip#english)
+
+- [History](09.History#english)
+
+    - [Open the history record window](09.History#open-the-history-record-window)
+
+    - [Function Description](09.History#function-description)
+
+
 
 # 简体中文
 
@@ -45,7 +54,7 @@
 
     - [注意事项](01.Installation#注意事项)
 
-- [安装Python包（当 Python 包未能自动安装时）](02.InstallationPackages.md#简体中文)
+- [安装Python包（当 Python 包未能自动安装时）](02.InstallationPackages#简体中文)
 
     - [自动安装](02.InstallationPackages#自动安装)
 
@@ -53,7 +62,7 @@
 
 - [语言选择](03.LanguageSelection#简体中文)
 
-- [翻译API配置](04.TranslationApiConfiguration.md#简体中文)
+- [翻译API配置](04.TranslationApiConfiguration#简体中文)
 
     - [打开翻译API配置窗口](04.TranslationApiConfiguration#打开翻译api配置窗口)
 
@@ -68,3 +77,11 @@
 - [主题风格](06.ThemeStyle#简体中文)
 
 - [自动翻译](07.AutomaticTranslation#简体中文)
+
+- [工具提示](08.Tooltip#简体中文)
+
+- [历史记录](09.History#简体中文)
+
+    - [打开记录记录窗口](09.History#打开记录记录窗口)
+
+    - [功能说明](09.History#功能说明)
