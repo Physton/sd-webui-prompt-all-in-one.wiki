@@ -6,11 +6,17 @@
 
 # English
 
-- Install
+- Installation
 
-    - [Installation Methods](01.Install#installation-methods)
+    - [Installation Methods](01.Installation#installation-methods)
 
-    - [Notes](01.Install#notes)
+    - [Notes](01.Installation#notes)
+
+- Installation Packages (When the Python package is not installed automatically)
+
+    - [Automatic Installation](02.InstallationPackages#automatic-installation)
+
+    - [Manual Installation](02.InstallationPackages#manual-installation)
 
 
 
@@ -18,6 +24,12 @@
 
 - 安装
 
-    - [安装方法](01.Install#安装方式)
+    - [安装方式](01.Installation#安装方式)
 
-    - [注意事项](01.Install#注意事项)
+    - [注意事项](01.Installation#注意事项)
+
+- 安装Python包（当 Python 包未能自动安装时）
+
+    - [自动安装](02.InstallationPackages#自动安装)
+
+    - [手动安装](02.InstallationPackages#手动安装)
