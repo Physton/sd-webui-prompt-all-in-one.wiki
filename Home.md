@@ -9,7 +9,7 @@
 > This project is developed by an individual, and the documentation is compiled by an individual. Please forgive any errors that may exist.
 
 > If you find this extension helpful, please give me a star on Github!
-> You could also buy me a coffee: [donate](https://github.com/Physton/sd-webui-prompt-all-in-one/blob/main/DONATE.MD)
+> You could also buy me a coffee: [donate](50.Donate#buy-me-a-coffee--请我喝杯咖啡)
 
 - [Installation](01.Installation#english)
 
@@ -151,13 +151,16 @@
 
     - [Q: Why does this extension not have a version number and update description?](40.FAQ#q-why-does-this-extension-not-have-a-version-number-and-update-description)
 
+- [Donation List](50.Donate#donation-list--捐赠列表)
+
+
 
 # 简体中文
 
 > 此项目来自个人开发，文档来自个人编译，如有错误，请谅解。
 
 > 如果你觉得这个扩展有帮助，请在Github上给我一颗星！
-> 你也可以请我喝杯咖啡: [donate](https://github.com/Physton/sd-webui-prompt-all-in-one/blob/main/DONATE.MD)
+> 你也可以请我喝杯咖啡: [donate](50.Donate#buy-me-a-coffee--请我喝杯咖啡)
 
 - [安装](01.Installation#简体中文)
 
@@ -298,3 +301,5 @@
     - [Q: 为什么之前有两个翻译按钮，现在还有一个了？](40.FAQ#q-为什么之前有两个翻译按钮现在还有一个了)
 
     - [Q: 为什么此扩展没有版本号和更新描述？](40.FAQ#q-为什么此扩展没有版本号和更新描述)
+
+- [捐赠列表](50.Donate#donation-list--捐赠列表)
