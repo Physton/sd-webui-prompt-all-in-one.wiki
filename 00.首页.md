@@ -1,6 +1,6 @@
 <div align="center">
 
-[English](Home) / [简体中文](首页) / [繁體中文](首頁)
+[English](Home) / [简体中文](00.首页) / [繁體中文](00.首頁)
 
 </div>
 
