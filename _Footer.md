@@ -1,4 +1,3 @@
-----
 > If you find this extension helpful, please give me a star on Github!
 > You could also buy me a coffee: [donate](#donate)
 > 
