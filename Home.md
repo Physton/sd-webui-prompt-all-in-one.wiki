@@ -6,11 +6,6 @@
 
 sd-webui-prompt-all-in-one is an extension based on [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) that aims to improve the user experience of the prompt/negative prompt input box. It has a more intuitive and powerful input interface, provides automatic translation, history and collection functions, and supports multiple languages to meet the needs of different users.
 
-> This project is developed by an individual, and the documentation is compiled by an individual. Please forgive any errors that may exist.
-
-> If you find this extension helpful, please give me a star on Github!
-> You could also buy me a coffee: [donate](50.Donate#buy-me-a-coffee--请我喝杯咖啡)
-
 - [Installation](01.Installation)
     - [Installation Methods](01.Installation#installation-methods)
     - [Notes](01.Installation#notes)
